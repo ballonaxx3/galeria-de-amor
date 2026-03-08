@@ -1,0 +1,90 @@
+/* Ajustes generales */
+body{
+    background:#ffe6f0;
+    text-align:center;
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:20px;
+}
+
+/* Imágenes responsivas */
+img{
+    max-width:100%;
+    height:auto;
+    border-radius:10px;
+}
+
+/* Título principal */
+.amor{
+    font-size:32px;
+    color:#ff2e63;
+    font-family:cursive;
+    text-shadow:2px 2px 8px rgba(255,255,255,0.7);
+    letter-spacing:2px;
+    margin-bottom:20px;
+}
+
+/* Galería */
+.galeria{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+/* Cards */
+.card{
+    width:90%;
+    max-width:250px;
+    background:white;
+    border-radius:15px;
+    padding:15px;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.15);
+    text-align:center;
+    transition:transform 0.3s, box-shadow 0.3s;
+}
+
+/* Animación al pasar el mouse */
+.card:hover{
+    transform:scale(1.05);
+    box-shadow:0px 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Contador */
+.numeros{
+    font-size:20px;
+    color:#444;
+    background:white;
+    padding:8px 14px;
+    border-radius:10px;
+    display:inline-block;
+    font-family:monospace;
+    box-shadow:0 3px 10px rgba(0,0,0,0.15);
+    margin-top:10px;
+}
+
+/* Card del contador */
+.card1{
+    width:90%;
+    max-width:300px;
+    background:#ffffff;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.15);
+    text-align:center;
+    margin:auto;
+}
+
+/* Ajuste para celulares */
+@media (max-width:600px){
+
+.amor{
+font-size:24px;
+}
+
+.numeros{
+font-size:16px;
+}
+
+}

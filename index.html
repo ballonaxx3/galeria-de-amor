@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="body">
+        <h1 class="amor">Nuestro nido de amor</h1>
+        <div class="card1">
+            <H2>Tiempo juntos</H2>
+        
+            <div id="reloj" class="numeros" > </div>
+        </div>
+        <h1>Tal ves no tenga muchas fotos pero aprecio cada momento contigo</h1>
+     <div class="galeria">
+        <div class="card">
+            <img src="1.png" alt="">
+        </div>
+        <div class="card">
+            <img src="2.png" alt="">
+        </div>
+        <div class="card">
+            <img src="3.jpg" alt="">
+        </div>
+
+        <div class="card">
+            <img src="4.jpg" alt="">
+        </div>
+
+
+
+
+
+
+
+
+     </div>
+
+
+
+
+
+
+      <script>
+const fechaInicio = new Date("2025-07-29T00:00:00");
+
+function actualizarReloj(){
+
+    const ahora = new Date();
+    const diferencia = ahora - fechaInicio;
+
+    const dias = Math.floor(diferencia / (1000*60*60*24));
+    const horas = Math.floor((diferencia / (1000*60*60)) % 24);
+
+    document.getElementById("reloj").innerHTML =
+        "Feliz " 
+        + dias + " dias " +
+        horas + " horas ❤️ " + "Juntos";
+}
+
+actualizarReloj(); 
+setInterval(actualizarReloj,1000);
+</script>
+
+</body>
+</html>
